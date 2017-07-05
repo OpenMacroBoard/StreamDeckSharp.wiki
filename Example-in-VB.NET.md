@@ -1,7 +1,6 @@
-The code was automatically converted from C# to VB.NET using this tool: http://converter.telerik.com/
+This is the VB.NET version of the example called "Austria". It was automatically converted from C# to VB.NET using this tool: http://converter.telerik.com/
 
-I made a correction in the for loop and changed the division operator from / to \\. The integer division is just used as a mathematical trick to calculate the row number more information about integer division here:
-
+I made a manual correction (because the converter got it wrong) in the for loop and changed the division operator from / to \\. The integer division is just used as a mathematical trick to calculate the row number more information about integer division here:
 * https://docs.microsoft.com/en-us/dotnet/visual-basic/language-reference/operators/integer-division-operator
 * https://docs.microsoft.com/en-us/dotnet/visual-basic/language-reference/operators/floating-point-division-operator
 
