@@ -5,11 +5,11 @@ Example:
 ```
 add-type -path 'WindowsPowerShell\StreamDeckSharp.dll'
 
-$deckInterface = [StreamDeckSharp.StreamDeck]::FromHID()
+$deckInterface = [StreamDeckSharp.StreamDeck]::OpenDevice()
 
 $POSH = [StreamDeckSharp.StreamDeckKeyBitmap]::FromFile(".\Pictures\PowerShell72x72.png")
 
-$deckInterface.SetKeyBitmap(0, $POSH.CloneBitmapData())
+$deckInterface.SetKeyBitmap(0, $POSH)
 
-$KeyEvent = Register-ObjectEvent -InputObject $deckInterface -EventName KeyPressed -SourceIdentifier buttonPress -Action {write-host $eventArgs.key)}
+$KeyEvent = Register-ObjectEvent -InputObject $deckInterface -EventName KeyStateChanged -SourceIdentifier buttonPress -Action {write-host $eventArgs.key)}
 ```
