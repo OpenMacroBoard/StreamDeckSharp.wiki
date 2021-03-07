@@ -14,7 +14,7 @@ _(you can use another video decoder, but IMHO AForge `VideoFileReader` is one of
 
 
 
-And not a few lines of code to make it work ;-)
+And a few lines of code to make it work ;-)
 
 ```csharp
 static void Main(string[] args)
