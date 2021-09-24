@@ -1,0 +1,1 @@
+Currently only Windows is "officially" supported. [I](https://github.com/wischi-chr)'m mostly using Windows atm and sadly don't have the time or devices to test everything on Linux and macOS.
